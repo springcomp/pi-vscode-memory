@@ -1,10 +1,10 @@
 import type { ExtensionAPI } from '@earendil-works/pi-coding-agent';
-import type { MemoryInput } from './types.ts';
+import type { MemoryInput } from './types.js';
 import {
   MemoryToolInputSchema,
   executeMemoryOperation,
   validateToolInput,
-} from './vscode-memory.ts';
+} from './vscode-memory.js';
 
 export default function vscodeMemoryExtension(pi: ExtensionAPI): void {
   pi.registerTool({

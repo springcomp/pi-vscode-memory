@@ -13,10 +13,19 @@
   "pi": {
     "extensions": ["./src/index.ts"]
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["pi", "pi-extension", "memory", "persistent-memory"],
+  "author": "springcomp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/springcomp/pi-vscode-memory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/springcomp/pi-vscode-memory/issues"
+  },
+  "homepage": "https://github.com/springcomp/pi-vscode-memory",
   "license": "MIT",
   "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^0.84.2",
     "@biomejs/biome": "^1.8.0",
     "@types/node": "^22.20.1",
     "@vitest/coverage-v8": "^3.2.7",
@@ -24,11 +33,9 @@
     "vitest": "^3.2.7"
   },
   "engines": {
-    "node": ">=20.0.0",
-    "pnpm": ">=9.0.0"
+    "node": ">=20.0.0"
   },
   "dependencies": {
-    "@earendil-works/pi-coding-agent": "^0.84.2",
     "typebox": "^1.3.16"
   }
 }
